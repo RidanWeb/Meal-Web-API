@@ -1,0 +1,12 @@
+.meals{
+
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    column-gap : 15px;
+}
+
+.detailsCard{
+
+    display: flex;
+    justify-content: center;
+}

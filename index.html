@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <section class="details">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div id="details-card" class="detailsCard">
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <header class="my-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="search-bar">
+              <form>
+                <div class="mb-3">
+                  <input
+                    id="searchValue"
+                    type="text"
+                    class="form-control w-75 d-inline"
+                    placeholder="Search your Meals..."
+                  />
+                  <input
+                    id="searchBtn"
+                    type="button"
+                    class="btn btn-outline-warning"
+                    value="Search"
+                  />
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+
+
+        <section class="meals-body">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="meals" id="meals"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <script
+      src="js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/foods.js"></script>
+  </body>
+</html>
